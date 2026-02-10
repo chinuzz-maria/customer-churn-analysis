@@ -1,5 +1,5 @@
 # Customer Churn Analysis and Prediction
-## Saiket Systems Internship Project
+##  Internship Project
 
 ---
 
@@ -256,32 +256,9 @@ Comprehensive documentation available for each task:
 
 ---
 
-## 📧 Contact & Feedback
-
-**Prepared for**: Saiket Systems Internship Program  
-**Domain**: Data Analysis  
-**Project Type**: Customer Churn Prediction  
-
-### Social Media
-Share your experience with the project:
-- Tag: @SaiketSystems
-- Hashtags: #SaiKetSystems #SaiKetInnovation #SaiKetAchievements
 
 ---
 
-## 📜 License
-
-This project is part of the Saiket Systems Internship Program.
-
----
-
-## 🙏 Acknowledgments
-
-- Saiket Systems for the internship opportunity
-- Telecommunications dataset providers
-- Open-source community for excellent tools and libraries
-
----
 
 ## 📊 Project Statistics
 
@@ -294,8 +271,7 @@ This project is part of the Saiket Systems Internship Program.
 
 ---
 
-**Project Complete** ✅  
-*Ready for LinkedIn showcase and portfolio presentation*
+
 
 #SaiKetSystems #DataAnalysis #MachineLearning #ChurnPrediction #CustomerAnalytics
 
